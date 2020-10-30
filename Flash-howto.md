@@ -19,9 +19,11 @@
 - Download and install the Microsoft Visual C++ Redistributable: https://aka.ms/vs/16/release/vc_redist.x64.exe
 - Download the flash tool: https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
 - Run ``flash.bat <image file>``
-- If flash.bat doesnt work, run the following commands manually:
-``rkdeveloptool db rk3308_loader_uart0_m0_emmc_port_support_sd_20190717.bin
-rkdeveloptool wl 0 <image file>
-rkdeveloptool rd``
+- If flash.bat doesnt work, run the following commands manually:  
+``
+rkdeveloptool db rk3308_loader_uart0_m0_emmc_port_support_sd_20190717.bin  
+rkdeveloptool wl 0 <image file>  
+rkdeveloptool rd  
+``
 
 
