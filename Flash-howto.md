@@ -1,4 +1,4 @@
-# Initial setup (you only have to do this once)
+# USB driver setup (you only have to do this once)
 ## Windows:
 - For setting up the generic usb driver we need Zadig, download here: https://zadig.akeo.ie/
 - Start Zadig.
@@ -16,7 +16,7 @@
 
 # Flashing
 ## Windows:
-- Download https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
+- Download the flash tool: https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
 - Run ``flash.bat <image file>``
 
 
