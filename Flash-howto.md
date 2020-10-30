@@ -11,7 +11,7 @@
 # Maskrom mode
 - Plug the device via USB.
 - Press and hold the maskrom button (right button), then short press reset button (left button).
-- Release maskrom key (important!)
+- Release both buttons
 - Now the RockPi is in maskrom mode
 
 # Flashing
