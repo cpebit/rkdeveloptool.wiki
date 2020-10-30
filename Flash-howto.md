@@ -16,6 +16,7 @@
 
 # Flashing
 ## Windows:
+- Download and install the Microsoft Visual C++ Redistributable: https://aka.ms/vs/16/release/vc_redist.x64.exe
 - Download the flash tool: https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
 - Run ``flash.bat <image file>``
 
