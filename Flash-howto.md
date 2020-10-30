@@ -17,6 +17,6 @@
 # Flashing
 ## Windows:
 - Download https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip and unzip somewhere.
-- Run flash.bat <image file>
+- Run ``flash.bat <image file>``
 
 
