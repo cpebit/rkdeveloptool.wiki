@@ -9,6 +9,7 @@
 - Wait a while until the generic USB driver is installed and you're done.
 
 # Maskrom mode
+- Eject the SD card if present
 - Plug the device via USB.
 - Press and hold the maskrom button (right button), then short press reset button (left button).
 - Release both buttons
