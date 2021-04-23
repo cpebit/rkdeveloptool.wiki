@@ -2,7 +2,7 @@
 ## Windows:
 - For setting up the generic usb driver we need Zadig, download here: https://zadig.akeo.ie/
 - Start Zadig.
-- Put the RockPi in maskrom mode, see below.
+- Put AAWireless in maskrom mode, see below.
 - In Zadig do: Options --> list all devices.
 - Select "Unknown device xxx" and validate the USB id is 2207 330E
 - Leave everything default (WinUSB driver) and click "Install driver"
@@ -11,9 +11,8 @@
 # Maskrom mode
 - Eject the SD card if present
 - Plug the device via USB.
-- Press and hold the maskrom button (right button), then short press reset button (left button).
-- Release both buttons
-- Now the RockPi is in maskrom mode
+- Hold the reset button for 10 seconds, the LED should go off
+- Now AAWireless is in maskrom mode
 
 # Flashing
 ## Windows:
