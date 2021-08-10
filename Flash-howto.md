@@ -22,7 +22,7 @@
 - If flash.bat doesnt work, run the following commands manually:
  
 ```
-rkdeveloptool db rk3308_loader_uart0_m0_emmc_port_support_sd_20190717.bin
+rkdeveloptool db rk3308_loader_uart0_m0_emmc_port_support_sd_20190717.bin or rv1126_loader_v1.05.106.bin
 rkdeveloptool wl 0 <image file>
 rkdeveloptool rd
 ```
