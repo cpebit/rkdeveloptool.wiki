@@ -11,7 +11,7 @@
 # Maskrom mode
 - Eject the SD card if present
 - Plug the device via USB.
-- Hold the reset button for 10 seconds, the LED should go off
+- Hold the reset button for 10 seconds, the LED should go off (for the RV1109 press the button once)
 - Now AAWireless is in maskrom mode
 
 # Flashing
