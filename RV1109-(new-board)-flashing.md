@@ -1,6 +1,6 @@
 # Initial (first) flash
 
-Because the maskrom button is messed up we need to first get it into maskrom mode from the factory firmware for the initial flash (yes, I know, this sucks :(.
+Because the maskrom button is messed up we need to first get it into maskrom mode from the factory firmware for the initial flash (yes, I know, this sucks :( ).
 - First download the android sdk platform tools: https://developer.android.com/studio/releases/platform-tools
 - And rkdeveloptool: https://github.com/Snirpo/rkdeveloptool/releases/download/1.0/rkdeveloptool-windows.zip. Please follow the instructions in the README on how to install.
 - Execute "adb reboot bootloader" in a terminal, the device is now in "flash mode"
