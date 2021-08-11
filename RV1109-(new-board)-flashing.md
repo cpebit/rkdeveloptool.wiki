@@ -22,6 +22,6 @@ bin/rkdeveloptool_windows.exe wl 0 <image file>
 bin/rkdeveloptool_windows.exe rd
 ```
 
-# Second flash
+# Normal flash
 - Put the device into flash mode by pressing the button once.
 - You can now flash with the respective flash_*.bat/sh commands for your OS.
