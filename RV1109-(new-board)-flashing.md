@@ -6,8 +6,15 @@ Because the maskrom button is messed up we need to first get it into maskrom mod
 - Execute "adb reboot bootloader" in a terminal, the device is now in "flash mode"
 - From the root of the rkdeveloptool folder execute:
 ```
+Linux / macOS
+
 sudo ./bin/rkdeveloptool_linux wl 0 <image file>
 sudo ./bin/rkdeveloptool_linux rd
+
+Windows
+
+bin/rkdeveloptool_linux wl 0 <image file>
+bin/rkdeveloptool_linux rd
 ```
 
 # Second flash
