@@ -1,3 +1,6 @@
+# Dependencies
+Download and install the Microsoft Visual C++ Redistributable: https://aka.ms/vs/16/release/vc_redist.x64.exe
+
 # USB driver setup (you only have to do this once)
 - For setting up the generic usb driver we need Zadig, download here: https://zadig.akeo.ie/
 - Start Zadig.
