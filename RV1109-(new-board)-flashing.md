@@ -26,4 +26,4 @@ bin/rkdeveloptool_windows.exe rd
 
 # Normal flash
 - Put the device into flash mode by pressing the button once.
-- You can now flash with the respective flash_*.bat/sh commands for your OS.
+- You can now flash with `flash_*.bat/sh <rk3308 or rv1109> <image>`
