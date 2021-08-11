@@ -1,6 +1,6 @@
 # Initial (first) flash
 
-For Windows please first install the USB driver: https://github.com/Snirpo/rkdeveloptool/wiki/USB-driver-setup-for-Windows
+For Windows please first install the USB driver: https://github.com/Snirpo/rkdeveloptool/wiki/Setup-for-Windows
 
 Because the maskrom button is messed up we need to first get it into maskrom mode from the factory firmware for the initial flash (yes, I know, this sucks :( ).
 - First download the android sdk platform tools: https://developer.android.com/studio/releases/platform-tools
