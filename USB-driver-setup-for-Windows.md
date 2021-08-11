@@ -3,6 +3,6 @@
 - Start Zadig.
 - Put AAWireless in maskrom mode, see below.
 - In Zadig do: Options --> list all devices.
-- Select "Unknown device xxx" and validate the USB id is 2207 330E
+- Select "Unknown device xxx" and validate the USB id is 2207 330E for the RK3308 based board or 2207 110B for the RV1109 based board.
 - Leave everything default (WinUSB driver) and click "Install driver"
 - Wait a while until the generic USB driver is installed and you're done.
