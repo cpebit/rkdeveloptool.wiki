@@ -18,8 +18,8 @@ sudo ./bin/rkdeveloptool_macos rd
 
 Windows
 
-bin/rkdeveloptool_linux wl 0 <image file>
-bin/rkdeveloptool_linux rd
+bin/rkdeveloptool_windows.exe wl 0 <image file>
+bin/rkdeveloptool_windows.exe rd
 ```
 
 # Second flash
