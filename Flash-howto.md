@@ -9,9 +9,8 @@
 - Wait a while until the generic USB driver is installed and you're done.
 
 # Maskrom mode
-- Eject the SD card if present
 - Plug the device via USB.
-- Hold the reset button for 10 seconds, the LED should go off (for the RV1109 press the button once)
+- Hold the reset button for 10 seconds, the LED should go off (for the RV1109 press and hold the button while plugging in the USB cable)
 - Now AAWireless is in maskrom mode
 
 # Flashing
